@@ -1,0 +1,5 @@
+aws_region          = "eu-west-1"
+project_id          = "cmtr-meqw5pg3"
+vpc_name            = "cmtr-meqw5pg3-vpc"
+public_subnet_name  = "cmtr-meqw5pg3-public-subnet-1"
+security_group_name = "cmtr-meqw5pg3-sg"
